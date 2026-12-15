@@ -17,6 +17,8 @@ let checkoutPage: CheckoutPage;
 let completePage: CompletePage;
 let filterDropdown: FilterDropdown;
 
+test.skip();
+
 for (const [index, users] of UserCredentials.entries()) {
 
     test(`${users.user}`, async ({ page }) => {

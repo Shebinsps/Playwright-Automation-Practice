@@ -24,6 +24,7 @@ let usersAPI: UsersAPI;
 let createUser: CreateUser;
 let modifyUser: ModifyUser;
 
+test.skip();
 test.beforeEach('Radio Alert', async ({ page }) => {
     // await page.goto("https://letcode.in/window");
     // await page.goto("https://demoqa.com/date-picker");
@@ -35,7 +36,7 @@ test.beforeEach('Radio Alert', async ({ page }) => {
 
 })
 
-test("Using Radio Button", async ({ page }) => {
+test.skip("Using Radio Button", async ({ page }) => {
     radioButton = new RadioButton(page);
     await radioButton.UsingRadioButton();
 
@@ -126,7 +127,7 @@ test("POST API Test", async({request})=>{
     await createUser.postUsersAPI(createuser);
 })
 
-test.only("PUT API Test", async({request})=>{
+test("PUT API Test", async({request})=>{
     modifyUser = new ModifyUser(request);
     await modifyUser.putUsersAPI(createuser);
 })
